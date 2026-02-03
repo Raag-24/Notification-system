@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+}
+
+.app-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 14px;
+}
+
+.actions {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+button {
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4338ca;
+}
+
+.main-content {
+    display: flex;
+    gap: 20px;
+}
+
+.notification-panel,
+.screen-panel {
+    background: white;
+    border-radius: 8px;
+    padding: 15px;
+    flex: 1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.notification-panel h3,
+.screen-panel h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+.notification-panel ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.notification-panel li {
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.notification-panel li:hover {
+    background: #f1f5f9;
+}
+
+.notification-panel li.unread {
+    background: #eef2ff;
+    font-weight: 600;
+    border-left: 4px solid #4f46e5;
+}
+
+.screen-box {
+    margin-top: 15px;
+    padding: 20px;
+    background: #f9fafb;
+    border-radius: 6px;
+    font-size: 16px;
+    color: #1f2937;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>In-App Notification System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <header>
+        <h1>🔔 In-App Notification System</h1>
+        <p class="subtitle">Simulating real-world notification behavior</p>
+    </header>
+
+    <div class="actions">
+        <button onclick="triggerNotification()">➕ Simulate Admin Notification</button>
+    </div>
+
+    <div class="main-content">
+
+        <div class="notification-panel">
+            <h3>Notifications</h3>
+            <ul id="notificationList"></ul>
+        </div>
+
+        <div class="screen-panel">
+            <h3>Current Screen</h3>
+            <div class="screen-box" id="screenText">
+                Home
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<audio id="notifySound">
+    <source src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg">
+</audio>
+
+<script src="app.js"></script>
+</body>
+</html>
